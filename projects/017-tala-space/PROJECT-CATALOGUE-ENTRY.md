@@ -1,0 +1,1 @@
+| 17 | TALA Space Studio | Interior design, spatial planning and fit-out coordination | Lusaka studio concept with four filterable space types, three fictional case studies, process and scope policies, material-selection guide and local project-brief builder |
