@@ -21,8 +21,8 @@ A growing catalogue of independent fictional-business website concepts. Every pr
 | 15 | FOLDLINE Packaging Studio | Branded paper packaging, labels and short-run print production | Lusaka packaging studio with filterable format catalogue, sector pathways, material guide, fictional design studies, production workflow and local-only project brief builder |
 | 16 | TALLYWAY Cargo & Trade | Freight forwarding, customs coordination and cross-border logistics | Lusaka freight desk concept with corridor explorer, sector pathways, document-readiness guide and local shipment brief / CBM tool |
 | 17 | TALA Space Studio | Interior design, spatial planning and fit-out coordination | Lusaka studio concept with four filterable space types, three fictional case studies, process and scope policies, material-selection guide and local project-brief builder |
-
 | 18 | EMBERLINE Fire Systems | Commercial fire protection systems, inspection coordination and maintenance | Lusaka fire-protection concept with filterable system catalogue, six sector pathways, maintenance-review planner, Zambia fire-certificate readiness guide, three fictional project notes and local-only project brief builder |
+| 19 | FIELDWELL Irrigation Studio | Agricultural irrigation systems and water-management services | Lusaka field-first irrigation studio with filterable system catalogue, crop-sector pathways, fictional field studies, project method, WARMA/FAO water guide, local-only brief generator and gross-volume calculator |
 
 New projects are added here. Each includes research, fictional business brief, multi-page static website, implementation notes, asset notes and QA checklist.
 
