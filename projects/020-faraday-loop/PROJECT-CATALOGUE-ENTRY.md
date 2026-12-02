@@ -1,0 +1,1 @@
+| 20 | FARADAY LOOP | Circular IT advisory, e-waste planning & IT asset disposition | Makeni, Lusaka client-side advisory concept with service filters, sector pathways, fictional project scenarios, responsibility-first process, Zambia data-care / e-waste guide and local-only asset inventory brief builder |
