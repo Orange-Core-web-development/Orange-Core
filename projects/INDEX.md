@@ -24,6 +24,8 @@ A growing catalogue of independent fictional-business website concepts. Every pr
 | 18 | EMBERLINE Fire Systems | Commercial fire protection systems, inspection coordination and maintenance | Lusaka fire-protection concept with filterable system catalogue, six sector pathways, maintenance-review planner, Zambia fire-certificate readiness guide, three fictional project notes and local-only project brief builder |
 | 19 | FIELDWELL Irrigation Studio | Agricultural irrigation systems and water-management services | Lusaka field-first irrigation studio with filterable system catalogue, crop-sector pathways, fictional field studies, project method, WARMA/FAO water guide, local-only brief generator and gross-volume calculator |
 
+| 20 | FARADAY LOOP | Circular IT advisory, e-waste planning & IT asset disposition | Makeni, Lusaka client-side advisory concept with service filters, sector pathways, fictional project scenarios, responsibility-first process, Zambia data-care / e-waste guide and local-only asset inventory brief builder |
+
 New projects are added here. Each includes research, fictional business brief, multi-page static website, implementation notes, asset notes and QA checklist.
 
 ## Challenge rules
