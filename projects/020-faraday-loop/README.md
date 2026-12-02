@@ -2,8 +2,8 @@
 
 **Tagline:** Retire technology. Keep its value moving.  
 **Niche:** Circular IT advisory, e-waste planning and IT asset disposition.  
-**Base:** Lusaka, Zambia (fictional; no visitor address).  
-**Service area:** Lusaka and selected Zambian organisations by arrangement (fictional).  
+**Base:** Makeni, Lusaka, Zambia (fictional; no visitor address).  
+**Service area:** Lusaka, Kitwe, Ndola and Livingstone by arrangement (fictional).  
 **Fictional contact:** hello@faradayloop.example · +260 000 000 000.
 
 > FARADAY LOOP is a fictional portfolio concept, not a real business. All locations, contacts, policies, service descriptions, case studies and operational details are illustrative.
