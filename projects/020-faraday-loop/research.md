@@ -82,7 +82,7 @@ A portfolio concept should not fabricate any of those credentials. FARADAY LOOP 
 - Local market examples and service conventions are visible on the provider websites listed above.
 
 ### Design assumptions
-- FARADAY LOOP, its location in Lusaka's Light Industrial Area, service coverage, staff, fees, policies, workflows and all project scenarios are fictional.
+- FARADAY LOOP, its fictional base in Makeni, Lusaka, and service area in Lusaka, Kitwe, Ndola and Livingstone, staff, fees, policies, workflows and all project scenarios are fictional.
 - The client-side advisory model is a positioning choice, not a claim about an existing Zambian provider.
 - The inventory form is a demonstration tool. It does not perform asset discovery, verify ownership, validate licence status, book collections, process personal data on a server or produce legal certificates.
 - No client testimonials, recycling volumes, environmental savings, certifications, licences or completed installations are claimed.
