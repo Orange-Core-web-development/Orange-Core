@@ -25,6 +25,7 @@ A growing catalogue of independent fictional-business website concepts. Every pr
 | 19 | FIELDWELL Irrigation Studio | Agricultural irrigation systems and water-management services | Lusaka field-first irrigation studio with filterable system catalogue, crop-sector pathways, fictional field studies, project method, WARMA/FAO water guide, local-only brief generator and gross-volume calculator |
 
 | 20 | FARADAY LOOP | Circular IT advisory, e-waste planning & IT asset disposition | Makeni, Lusaka client-side advisory concept with service filters, sector pathways, fictional project scenarios, responsibility-first process, Zambia data-care / e-waste guide and local-only asset inventory brief builder |
+| 21 | SOLSTICE WORKS | Commercial & industrial solar PV, battery storage and hybrid power | Lusaka commercial-energy studio with filterable system catalogue, sector pathways, fictional project scenarios, Zambia ERB/ZESCO guide, local project brief builder and illustrative load/battery arithmetic |
 
 New projects are added here. Each includes research, fictional business brief, multi-page static website, implementation notes, asset notes and QA checklist.
 
