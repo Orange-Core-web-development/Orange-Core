@@ -27,6 +27,7 @@ A growing catalogue of independent fictional-business website concepts. Every pr
 | 21 | SOLSTICE WORKS | Commercial & industrial solar PV, battery storage and hybrid power | Lusaka commercial-energy studio with filterable system catalogue, sector pathways, fictional project scenarios, Zambia ERB/ZESCO guide, local project brief builder and illustrative load/battery arithmetic |
 | 22 | QUIETFORM Studio | Commercial room acoustics and acoustic interior planning | Lusaka room-acoustics studio with service catalogue, sector pathways, technical field notes and local-only project brief builder |
 | 23 | PASSLINE Kitchen Systems | Commercial kitchen planning, equipment coordination and fit-out | Lusaka workflow-first kitchen planning concept with filterable systems catalogue, sector pathways, delivery method, regulatory field notes and local-only project brief builder |
+| 24 | CATCHMENT Studio | Roof-based rainwater harvesting systems | Lusaka planning-first concept with four use-case systems, roof-yield estimator, water-quality field guide, maintenance checklist and local-only project brief builder |
 
 New projects are added here. Each includes research, fictional business brief, multi-page static website, implementation notes, asset notes and QA checklist.
 
