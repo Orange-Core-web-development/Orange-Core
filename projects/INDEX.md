@@ -29,6 +29,8 @@ A growing catalogue of independent fictional-business website concepts. Every pr
 | 23 | PASSLINE Kitchen Systems | Commercial kitchen planning, equipment coordination and fit-out | Lusaka workflow-first kitchen planning concept with filterable systems catalogue, sector pathways, delivery method, regulatory field notes and local-only project brief builder |
 | 24 | CATCHMENT Studio | Roof-based rainwater harvesting systems | Lusaka planning-first concept with four use-case systems, roof-yield estimator, water-quality field guide, maintenance checklist and local-only project brief builder |
 
+| 25 | WAYMARK/STUDIO | Commercial signage, environmental graphics & wayfinding | Lusaka wayfinding concept with strategy-led service catalogue, accessibility field notes and local-only project brief generator |
+
 New projects are added here. Each includes research, fictional business brief, multi-page static website, implementation notes, asset notes and QA checklist.
 
 ## Challenge rules
