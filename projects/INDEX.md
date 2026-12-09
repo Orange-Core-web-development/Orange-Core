@@ -30,6 +30,7 @@ A growing catalogue of independent fictional-business website concepts. Every pr
 | 24 | CATCHMENT Studio | Roof-based rainwater harvesting systems | Lusaka planning-first concept with roof-yield estimator |
 | 25 | WAYMARK/STUDIO | Commercial signage, environmental graphics & wayfinding | Lusaka wayfinding concept with accessibility field notes |
 | 26 | TERRAFRAME Geospatial Studio | Drone-enabled geospatial mapping, construction progress and visual inspection | Lusaka aerial-data studio with capability pathways, Zambia RPAS fieldbook and local-only project brief generator |
+| 27 | KERNLINE Access | Industrial rope access, difficult-access inspection and maintenance | Lusaka planning-first work-at-height concept with capability catalogue, safe-method reference page and local-only project brief generator |
 
 New projects are added here. Each includes research, fictional business brief, multi-page static website, implementation notes, asset notes and QA checklist.
 
