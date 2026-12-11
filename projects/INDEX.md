@@ -32,6 +32,7 @@ A growing catalogue of independent fictional-business website concepts. Every pr
 | 26 | TERRAFRAME Geospatial Studio | Drone-enabled geospatial mapping, construction progress and visual inspection | Lusaka aerial-data studio with capability pathways, Zambia RPAS fieldbook and local-only project brief generator |
 | 27 | KERNLINE Access | Industrial rope access, difficult-access inspection and maintenance | Lusaka planning-first work-at-height concept with capability catalogue, safe-method reference page and local-only project brief generator |
 | 28 | NORTHLIGHT Studio | Architectural, interiors and commercial property photography | Lusaka editorial photography concept with portfolio studies, service catalogue, licensing guide and local-only project brief generator |
+| 29 | SUNFIELD Systems | Solar water pumping, storage, irrigation planning and farm energy | Lusaka planning-first agricultural energy concept with four service pages, field method and local-only project brief generator |
 
 New projects are added here. Each includes research, fictional business brief, multi-page static website, implementation notes, asset notes and QA checklist.
 
